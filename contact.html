@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | 324 Streetwear</title>
+  <!-- External CSS keeps the navigation, typography and cards consistent. -->
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Internal CSS shows feedback when the demo form reaches its target. -->
+  <style>
+    #confirmation { display: none; }
+    #confirmation:target { display: block; padding: 1rem; background: #e5edce; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html" aria-label="324 Streetwear home">324</a>
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="category-1.html">Catalog</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+    <a href="bag.html">Bag</a>
+    </nav>
+  </header>
+  <main class="support"><h1>Contact us</h1><section><h2>Contact</h2><a href="#inquiry">Open inquiry form</a></section><section><h2>Customer support hours</h2><p>Self-service FAQs available anytime</p></section><section><h2>Frequently asked questions</h2><details><summary>How do I choose my size?</summary><p>Open Purchase and select from XS, S, M, L, XL, 2XL or 3XL.</p></details><details><summary>Can I order more than one item?</summary><p>Yes. Tick each product in the bag and set its quantity.</p></details><details><summary>How do I remove an item?</summary><p>Untick its box before checkout.</p></details><details><summary>How do I know my order is confirmed?</summary><p>The demo checkout opens a confirmation page.</p></details><details><summary>What payment methods do you take?</summary><p>This student storefront simulates checkout. No payment information is collected.</p></details><details><summary>Do you ship internationally?</summary><p>These are classroom products. Orders are not shipped.</p></details></section><section id="inquiry"><h2>Send an inquiry</h2><form action="contact.html#confirmation" method="get">
+        <label for="customer">Name</label>
+        <input id="customer" required>
+        <label for="email">Email address</label>
+        <input id="email" type="email" required>
+        <label for="message">Your question</label>
+        <textarea id="message" rows="5" required></textarea>
+        <button class="button" type="submit">Submit demo inquiry</button>
+      </form><p id="confirmation">Demo inquiry complete. Your entries passed the form checks.</p></section></main>
+  <footer>324 Streetwear · Student concept store</footer>
+</body>
+</html>

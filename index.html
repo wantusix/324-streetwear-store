@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | 324 Streetwear</title>
+  <!-- External CSS keeps the navigation, typography and cards consistent. -->
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Internal CSS: the home navigation sits directly over the campaign artwork. */
+    .campaign { position:relative; isolation:isolate; min-height:100vh; min-height:100svh; overflow:hidden; background:#000; color:white; }
+    .campaign-art { position:absolute; inset:0; z-index:-2; display:grid; place-items:center; font:italic 900 clamp(6rem,22vw,24rem)/1 Arial,sans-serif; letter-spacing:-.08em; padding-right:.08em; }
+    .campaign::after { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(90deg,#0009,transparent 43%),linear-gradient(180deg,#0004,transparent 22%); }
+    .campaign header { width:100%; padding:clamp(20px,3vw,48px); border:0; align-items:flex-start; }
+    .campaign .brand { font-size:clamp(3rem,5vw,5rem); line-height:.85; }
+    .campaign nav { display:grid; gap:0; margin-top:1.75rem; }
+    .campaign nav a,.bag-link,.picks-link { width:fit-content; font-size:.8rem; font-weight:700; text-transform:uppercase; text-decoration:none; }
+    .campaign nav a { padding:.3rem 0; }
+    .campaign a:hover,.campaign a:focus-visible { text-decoration:underline; }
+    .picks-link { display:inline-block; margin:2rem clamp(20px,3vw,48px); }
+    .campaign { display:flex; flex-direction:column; justify-content:space-between; }
+    main { padding:0; width:100%; }
+    #featured { width:min(1140px,92%); margin:3rem auto; }
+    @media(max-width:650px) {
+      .campaign-art { inset:30% 0 9%; }
+      .campaign nav a { padding:.55rem 0; }
+      .campaign::after { background:linear-gradient(90deg,#0007,transparent 65%); }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="campaign" aria-label="324 Streetwear collection">
+      <div class="campaign-art" aria-hidden="true">324</div>
+      <header>
+        <div>
+          <h1 style="margin:0"><a class="brand" href="index.html" aria-label="324 Streetwear home">324</a></h1>
+          <nav aria-label="Main navigation">
+            <a href="category-1.html">Shop all</a>
+            <a href="category-1.html#tees">Graphic tees</a>
+            <a href="category-1.html#hoodies">Hoodies</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+          </nav>
+        </div>
+        <a class="bag-link" href="bag.html">Bag</a>
+      </header>
+      <a class="picks-link" href="#featured">Featured picks ↓</a>
+    </section>
+    <section id="featured"><h2>Featured picks</h2><div class="grid">
+<article class="card" id="double-cherry-tee"><img src="images/tees/double-cherry-tee.webp" alt="White tee with two black cherries with numbered highlights"><h3>Double Cherry Tee</h3><p>Two black cherries with numbered highlights.</p><p class="price">₱670</p><a class="button" href="products/double-cherry-tee.html" aria-label="View details for Double Cherry Tee">View details</a> <a class="button" href="bag.html#double-cherry-tee">Purchase</a></article>
+<article class="card" id="forest-orbit-hoodie"><img src="images/hoodies/forest-orbit-hoodie.webp" alt="Forest-green hoodie with cream orbit and star"><h3>Forest Orbit Hoodie</h3><p>Cream orbit and star.</p><p class="price">₱1,290</p><a class="button" href="products/forest-orbit-hoodie.html" aria-label="View details for Forest Orbit Hoodie">View details</a> <a class="button" href="bag.html#forest-orbit-hoodie">Purchase</a></article>
+<article class="card" id="orange-dice-hoodie"><img src="images/hoodies/orange-dice-hoodie.webp" alt="Black hoodie with two orange dice below white lettering"><h3>Orange Dice Hoodie</h3><p>Two orange dice below white lettering.</p><p class="price">₱1,350</p><a class="button" href="products/orange-dice-hoodie.html" aria-label="View details for Orange Dice Hoodie">View details</a> <a class="button" href="bag.html#orange-dice-hoodie">Purchase</a></article></div></section>
+  </main>
+  <footer>324 Streetwear · Student concept store</footer>
+</body></html>
